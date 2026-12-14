@@ -1,11 +1,11 @@
 {
     "name": "hryvinskyi/magento2-privacy-consent-pack",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Privacy consent checkboxes for Magento 2 store forms and a journal of consents as evidence: versioned consents per store view, checkboxes in the registration, contact, newsletter, product review and checkout forms, a server check for required consents, the consents page of the customer account, withdrawal, and the admin screens for consents and the journal.",
     "type": "metapackage",
     "require": {
         "magento/framework": "*",
-        "hryvinskyi/magento2-client-address": "1.0.*",
+        "hryvinskyi/magento2-client-address": "1.1.*",
         "hryvinskyi/magento2-privacy-consent-api": "1.0.*",
         "hryvinskyi/magento2-privacy-consent": "1.0.*",
         "hryvinskyi/magento2-privacy-consent-admin-ui": "1.0.*",
